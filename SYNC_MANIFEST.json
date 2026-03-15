@@ -1,0 +1,6 @@
+{
+  "slug": "skill-gws-chat",
+  "kind": "skill",
+  "repoUrl": "https://github.com/phantasy-bot/skill-gws-chat",
+  "phase": "source-extracted"
+}
